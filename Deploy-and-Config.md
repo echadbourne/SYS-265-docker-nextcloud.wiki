@@ -13,4 +13,5 @@ At this point I had a complete.yaml file, so now I was able to clone my own git 
 From there I was able to access the Nextcloud login page by going to http://[hostname]:8008 and create an admin account, then I logged in with the default credentials and changed them in the application under user settings.
 
 <img width="724" alt="Screenshot 2024-02-16 at 10 34 45 AM" src="https://github.com/echadbourne/SYS-265-docker-nextcloud/assets/122904467/1b41dfcc-53ee-479b-858c-e8a272cbc43f">
+
 > This is what it looked like after I finished customizing my user
